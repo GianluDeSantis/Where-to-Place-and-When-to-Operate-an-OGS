@@ -1,0 +1,21 @@
+# raw and intermediate data (not distributed)
+ISM/
+clean/
+cache_dataset/
+
+# generated figures
+*.png
+
+# python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+
+# run outputs and locally trained models (only the cross-site Abu models are distributed)
+results_*/
+*.joblib
+outputs_orchestrator/models/
+outputs_site_selection/models/seed_*/single_*
