@@ -1,0 +1,55 @@
+{
+  "bin_edges_cm": [
+    0.0,
+    3.0,
+    6.0,
+    12.0,
+    24.0,
+    "inf"
+  ],
+  "pipeline": "base features + soft + temperature; cross-site T from Abu hold-out, single-site T from each site's own inner calibration fold; figures seed-averaged",
+  "seeds": [
+    42,
+    1,
+    7,
+    123
+  ],
+  "features_single": [
+    "d_ext_temp",
+    "press",
+    "d_humid",
+    "wat_col_hei",
+    "month",
+    "sin_doy",
+    "cos_doy",
+    "sin_time",
+    "cos_time"
+  ],
+  "features_cross": [
+    "d_ext_temp",
+    "press",
+    "d_humid",
+    "wat_col_hei",
+    "sin_time",
+    "cos_time"
+  ],
+  "metrics": [
+    "TVD/overlap%",
+    "Wasserstein-1 (cm)",
+    "macro/weighted F1"
+  ],
+  "single_sites": [
+    "abu",
+    "vigo",
+    "vigo_ogs",
+    "ibk"
+  ],
+  "cross_tests": [
+    "abu->vigo",
+    "abu->vigo_ogs",
+    "abu->ibk"
+  ],
+  "robustness_sites": [
+    "vigo_ogs"
+  ]
+}

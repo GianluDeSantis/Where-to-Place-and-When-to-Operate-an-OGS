@@ -1,0 +1,60 @@
+{
+  "features": [
+    "d_ext_temp",
+    "press",
+    "d_humid",
+    "wat_col_hei",
+    "sin_time",
+    "cos_time"
+  ],
+  "classes_present": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "n_classes": 5,
+  "class_names": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "bin_edges_cm": [
+    0.0,
+    3.0,
+    6.0,
+    12.0,
+    24.0,
+    "inf"
+  ],
+  "temperature": 2.1,
+  "imputer_strategy": "median",
+  "imputer_medians": [
+    24.2,
+    1002.9,
+    64.9,
+    3.343,
+    -0.0348994967025008,
+    0.7343225094356856
+  ],
+  "xgb_params": {
+    "n_estimators": 747,
+    "max_depth": 6,
+    "learning_rate": 0.24338602748245422,
+    "subsample": 0.7088528997538541,
+    "colsample_bytree": 0.6873761748867334,
+    "min_child_weight": 7,
+    "gamma": 0.2499059687222197,
+    "reg_alpha": 0.015002023826515765,
+    "reg_lambda": 6.945512814557502
+  },
+  "random_state": 42,
+  "inference": "proba = pipe.predict_proba(X[features]); scatter into n_classes via classes_present; then temp_scale(proba, temperature)",
+  "experiment": "cross",
+  "trained_on": "abu",
+  "seed": 123,
+  "kind": "cross",
+  "note": "transfer model: apply to any new site"
+}
