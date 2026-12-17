@@ -1,7 +1,11 @@
 # Where to Place and When to Operate an Optical Ground Station: a Machine Learning Based Approach
 
 Code accompanying the paper *Where to Place and When to Operate an Optical Ground Station:
-a Machine Learning Based Approach*, G. De Santis et al. (preprint in preparation).
+a Machine Learning Based Approach*
+
+
+https://doi.org/10.48550/arXiv.2612.24177
+
 
 The repository contains two independent pipelines, both working on Fried-parameter
 ($r_0$) and ground-weather measurements from ISM DIMM stations:
